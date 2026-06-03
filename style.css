@@ -727,6 +727,299 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
 .final-price-tax { font-size: .75rem; color: var(--gray); letter-spacing: .04em; }
 
 /* ============================================================
+   STORY（変化のストーリー）
+   ============================================================ */
+.story { background: var(--cream); color: #2a2018; }
+
+.story-container {
+  max-width: 720px;
+}
+
+.story-label {
+  font-family: var(--serif);
+  font-size: .95rem;
+  font-style: italic;
+  color: #8a6a30;
+  letter-spacing: .04em;
+  margin-bottom: 48px;
+  display: block;
+}
+
+.story-block {
+  margin-bottom: 40px;
+}
+
+.story-text {
+  font-size: 1rem;
+  font-weight: 300;
+  line-height: 2.1;
+  color: #3a2e22;
+  margin-bottom: 20px;
+}
+.story-text--muted { color: #6a5a48; }
+.story-text strong { font-weight: 500; color: #1a1208; }
+
+/* 共感ブロック */
+.story-emphathy {
+  background: var(--cream-dark);
+  border-left: 2px solid var(--gold);
+  padding: 32px 28px;
+  margin: 48px 0;
+}
+
+.story-you {
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #2a1e10;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.story-list {
+  list-style: none;
+  margin-bottom: 24px;
+}
+.story-list li {
+  font-size: .9rem;
+  font-weight: 300;
+  color: #4a3a28;
+  line-height: 1.8;
+  padding: 6px 0 6px 16px;
+  position: relative;
+}
+.story-list li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--gold);
+  font-size: .8rem;
+}
+
+/* 区切り */
+.story-divider {
+  text-align: center;
+  padding: 40px 0;
+  color: rgba(201,168,85,.5);
+  font-size: 1.5rem;
+  letter-spacing: .5em;
+}
+
+/* 転機ラベル */
+.story-label-inner {
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  font-style: italic;
+  color: #8a6a30;
+  margin-bottom: 20px;
+  display: block;
+}
+
+/* プルクォート */
+.story-pullquote {
+  font-family: var(--serif);
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  font-weight: 500;
+  font-style: italic;
+  color: #2a1e10;
+  line-height: 1.65;
+  padding: 40px 0;
+  border-top: 1px solid rgba(201,168,85,.3);
+  border-bottom: 1px solid rgba(201,168,85,.3);
+  margin: 48px 0;
+  text-align: center;
+}
+
+/* 締め */
+.story-closing {
+  text-align: center;
+  padding: 48px 0 0;
+}
+.story-closing-text {
+  font-size: .95rem;
+  font-weight: 300;
+  line-height: 2.2;
+  color: #4a3a28;
+  margin-bottom: 32px;
+}
+
+/* ============================================================
+   PATHS（課題別導線）
+   ============================================================ */
+.path-cards { display: grid; gap: 2px; background: rgba(255,255,255,.04); margin-bottom: 8px; }
+
+.path-card {
+  background: var(--dark-2);
+  overflow: hidden;
+  transition: background .2s;
+}
+.path-card:hover { background: var(--dark-3); }
+
+.path-img-wrap {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+}
+.path-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+.path-card:hover .path-img-wrap img { transform: scale(1.04); }
+
+.path-body { padding: 24px 22px; }
+.path-type {
+  font-size: .68rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 8px;
+  font-weight: 400;
+}
+.path-title {
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--white);
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+.path-desc {
+  font-size: .85rem;
+  font-weight: 300;
+  color: var(--gray-text);
+  line-height: 1.85;
+  margin-bottom: 14px;
+}
+.path-lesson {
+  font-size: .78rem;
+  color: var(--gold);
+  font-style: italic;
+  font-family: var(--serif);
+}
+
+/* ============================================================
+   PRODUCT（商品紹介）
+   ============================================================ */
+.product { background: var(--cream); color: var(--black); }
+
+.product-intro {
+  font-size: .9rem;
+  font-weight: 300;
+  line-height: 2;
+  color: #4a3a28;
+  margin-bottom: 48px;
+  margin-top: -16px;
+}
+
+.product-price-block {
+  text-align: center;
+  padding: 40px 24px;
+  background: var(--dark);
+  margin-bottom: 48px;
+}
+.product-price-label {
+  font-family: var(--serif);
+  font-size: .85rem;
+  font-style: italic;
+  color: var(--gray-text);
+  letter-spacing: .1em;
+  margin-bottom: 12px;
+}
+.product-price-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.product-price-original { font-size: .85rem; text-decoration: line-through; color: var(--gray); }
+.product-price-arrow { color: var(--gold); font-weight: 300; }
+.product-price-big {
+  font-family: var(--serif);
+  font-size: 3rem;
+  font-weight: 500;
+  color: var(--gold-light);
+  line-height: 1;
+}
+.product-price-tax { font-size: .75rem; color: var(--gray-text); }
+
+.product-features { display: grid; gap: 24px; margin-bottom: 8px; }
+.product-feature {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  padding-bottom: 24px;
+  border-bottom: 1px solid rgba(0,0,0,.08);
+}
+.product-feature:last-child { border-bottom: none; }
+.pf-num {
+  font-family: var(--serif);
+  font-size: 2rem;
+  font-weight: 400;
+  color: rgba(201,168,85,.35);
+  flex-shrink: 0;
+  width: 48px;
+  line-height: 1;
+}
+.product-feature h3 { font-size: .95rem; font-weight: 500; margin-bottom: 6px; color: #2a1e10; }
+.product-feature p  { font-size: .85rem; font-weight: 300; line-height: 1.85; color: #5a4a38; }
+
+/* ============================================================
+   FINAL CTA
+   ============================================================ */
+.final-cta { background: var(--dark); }
+.final-cta-title { margin-top: 40px; }
+
+.final-cta-body {
+  font-size: .88rem;
+  font-weight: 300;
+  line-height: 2.2;
+  margin-bottom: 40px;
+}
+.final-cta-visual {
+  overflow: hidden;
+  margin-bottom: 0;
+}
+.final-cta-visual img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+.final-price-block {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 32px 0;
+  border-top: 1px solid rgba(201,168,85,.15);
+  border-bottom: 1px solid rgba(201,168,85,.15);
+}
+.final-price-text {
+  font-family: var(--serif);
+  font-size: .8rem;
+  font-style: italic;
+  letter-spacing: .12em;
+  color: var(--gray-text);
+  margin-bottom: 10px;
+}
+.final-price-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.price-strike { text-decoration: line-through; color: var(--gray); font-size: .85rem; }
+.final-price-big {
+  font-family: var(--serif);
+  font-size: 3.6rem;
+  font-weight: 500;
+  color: var(--gold-light);
+  line-height: 1;
+}
+.final-price-tax { font-size: .75rem; color: var(--gray); letter-spacing: .04em; }
+
+/* ============================================================
    FOOTER
    ============================================================ */
 .site-footer {
@@ -813,6 +1106,8 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
   .safety-list    { grid-template-columns: 1fr 1fr; }
   .story-cards    { grid-template-columns: 1fr 1fr; }
   .lifestyle-grid { grid-template-columns: 1fr 1fr; }
+  .path-cards     { grid-template-columns: repeat(3, 1fr); }
+  .product-features { grid-template-columns: 1fr 1fr; }
   .cta-group      { flex-direction: row; flex-wrap: wrap; }
 
   .step-content {
